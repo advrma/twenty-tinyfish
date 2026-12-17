@@ -133,11 +133,9 @@ The unit tests mock TinyFish and the Twenty API, so they run offline. `yarn test
 
 ## Plan for getting Twenty to repost it
 
-```bash
 1. Submit the app for Twenty's marketplace review, so it can be listed next to their Exa and People Data Labs apps. A listing gives Twenty its own reason to announce it.
 2. Send Twenty's team the video and repo by DM the day so they can quote it.
 3. Post the demo from TinyFish's X account, tagging Twenty and its founders, with the repo link in the first reply.
-```
 
 ## License
 
