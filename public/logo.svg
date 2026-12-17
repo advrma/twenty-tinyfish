@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TinyFish for Twenty">
+  <rect width="64" height="64" rx="14" fill="#0E1B2B"/>
+  <path d="M14 32c6-9 15-13 24-11 4 1 8 4 10 7l6-5v18l-6-5c-2 3-6 6-10 7-9 2-18-2-24-11z" fill="#4FD1C5"/>
+  <circle cx="24" cy="30" r="2.6" fill="#0E1B2B"/>
+</svg>
