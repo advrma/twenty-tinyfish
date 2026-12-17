@@ -4,7 +4,7 @@
 
 A Twenty app built on [TinyFish](https://www.tinyfish.ai): Search, Fetch and the TinyFish web agent, running inside [Twenty](https://twenty.com), the open-source CRM.
 
-> Demo video: _add link_ · Uncut screen recording: _add link_
+> Demo video: https://drive.google.com/file/d/13jPH6SkgmITDLiYtSN9PfHjlSivo8BnQ/view?usp=sharing · Uncut screen recording: https://drive.google.com/file/d/1aZiC5lKK7OUSc0jc3-j5WQfDg4ntPx-r/view?usp=sharing
 
 ## What it does
 
